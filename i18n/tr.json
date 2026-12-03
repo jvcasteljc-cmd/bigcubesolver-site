@@ -252,5 +252,10 @@
 "acc.h1": "Test erişimi",
 "acc.d": "Zaten test grubunda olanlar için. Bağlantıyı Play Store'da kullandığın <b>aynı Google hesabıyla</b> aç ve <b>Test kullanıcısı ol</b>'a dokun.",
 "acc.b": "Test kullanıcısı ol",
-"acc.after": "Sonra açılan sayfada <b>Google Play'den indir</b>'e dokun. Test süresince uygulama Play Store aramalarında görünmez, yalnızca bu bağlantıyla açılır. Kullanılabilir olması birkaç saat sürebilir; telefonu yeniden başlatmak çoğu zaman işe yarar."
+"acc.after": "Sonra açılan sayfada <b>Google Play'den indir</b>'e dokun. Test süresince uygulama Play Store aramalarında görünmez, yalnızca bu bağlantıyla açılır. Kullanılabilir olması birkaç saat sürebilir; telefonu yeniden başlatmak çoğu zaman işe yarar.",
+"app.title": "Big Cube Solver'ı edin",
+"app.h1": "Big Cube Solver Google Play'e geliyor",
+"app.d": "2x2'den 15x15'e her küpü tara, çöz ve süresini tut: bu ay Google Play'de, Android telefonlar için. 2x2, 3x3 ve 4x4 sonsuza dek ücretsiz.",
+"app.b": "İlk sen öğren",
+"app.more": "Çıkış haberleri için topluluğumuza katıl ya da <a href=\"/\">uygulamanın neler yaptığına</a> bak."
 }

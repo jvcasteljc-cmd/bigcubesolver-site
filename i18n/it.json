@@ -252,5 +252,10 @@
 "acc.h1": "Accesso tester",
 "acc.d": "Per i tester già nel gruppo. Apri il link con lo <b>stesso account Google</b> che usi nel Play Store e tocca <b>Diventa tester</b>.",
 "acc.b": "Diventa tester",
-"acc.after": "Poi, nella pagina che si apre, tocca <b>scaricala su Google Play</b>. Durante il test l’app non compare nelle ricerche del Play Store, solo tramite quel link. Possono volerci alcune ore perché sia disponibile; riavviare il telefono spesso aiuta."
+"acc.after": "Poi, nella pagina che si apre, tocca <b>scaricala su Google Play</b>. Durante il test l’app non compare nelle ricerche del Play Store, solo tramite quel link. Possono volerci alcune ore perché sia disponibile; riavviare il telefono spesso aiuta.",
+"app.title": "Scarica Big Cube Solver",
+"app.h1": "Big Cube Solver arriva su Google Play",
+"app.d": "Scansiona, risolvi e cronometra qualsiasi cubo da 2x2 a 15x15: questo mese su Google Play, per telefoni Android. 2x2, 3x3 e 4x4 sono gratis per sempre.",
+"app.b": "Sappilo per primo",
+"app.more": "Unisciti alla nostra community per le novità sul lancio, o scopri <a href=\"/\">cosa fa l’app</a>."
 }

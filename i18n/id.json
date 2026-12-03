@@ -252,5 +252,10 @@
 "acc.h1": "Akses penguji",
 "acc.d": "Untuk penguji yang sudah ada di grup. Buka tautan dengan <b>akun Google yang sama</b> dengan yang Anda pakai di Play Store dan ketuk <b>Menjadi penguji</b>.",
 "acc.b": "Menjadi penguji",
-"acc.after": "Lalu, di halaman yang terbuka, ketuk <b>download di Google Play</b>. Selama pengujian, aplikasi tidak muncul di pencarian Play Store, hanya lewat tautan itu. Bisa butuh beberapa jam sampai tersedia; memulai ulang ponsel sering membantu."
+"acc.after": "Lalu, di halaman yang terbuka, ketuk <b>download di Google Play</b>. Selama pengujian, aplikasi tidak muncul di pencarian Play Store, hanya lewat tautan itu. Bisa butuh beberapa jam sampai tersedia; memulai ulang ponsel sering membantu.",
+"app.title": "Dapatkan Big Cube Solver",
+"app.h1": "Big Cube Solver segera hadir di Google Play",
+"app.d": "Pindai, selesaikan, dan catat waktu kubus apa pun dari 2x2 hingga 15x15: bulan ini di Google Play, untuk ponsel Android. 2x2, 3x3, dan 4x4 gratis selamanya.",
+"app.b": "Jadilah yang pertama tahu",
+"app.more": "Gabung komunitas kami untuk kabar peluncuran, atau lihat <a href=\"/\">apa yang bisa dilakukan aplikasi</a>."
 }
