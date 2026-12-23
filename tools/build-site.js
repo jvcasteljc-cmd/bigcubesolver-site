@@ -43,6 +43,16 @@ const escAttr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 const DISCORD = 'https://discord.gg/y9jGsKEgtp';
 const NAV = [['home', '/'], ['patterns', '/patterns'], ['faq', '/faq'], ['numbers', '/numbers'], ['community', '/community'], ['support', '/support'], ['privacy', '/privacy']];
 const GLOBE = '<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>';
+// CHRISTMAS OFFER (owner, 2026-12-23): US$1 off the three products in Play Console
+// until January 4. The strip removes itself once PROMO_UNTIL has passed (noon UTC on
+// Jan 5 = the end of Jan 4 across the Americas), so a late rebuild cannot leave it up;
+// to take it out for good: PROMO_UNTIL = '' and rebuild.
+const PROMO_UNTIL = '2027-01-05T12:00:00Z';
+function promo() {
+  if (!PROMO_UNTIL || Date.now() >= Date.parse(PROMO_UNTIL)) return '';
+  // below the sticky header, so it scrolls away (two lines on a phone)
+  return `\n<a class="promo" href="/app">${all('promo.xmas')}</a><script>if(Date.now()>=Date.parse('${PROMO_UNTIL}'))document.currentScript.previousElementSibling.remove()</script>`;
+}
 function header(page) {
   const links = NAV.map(([id, href]) => `<a href="${href}"${id === page ? ' aria-current="page"' : ''}>${all('nav.' + id)}</a>`).join('');
   const codes = LANGS.map(([c]) => `<span data-lang="${c}">${c.toUpperCase()}</span>`).join('');
@@ -55,7 +65,7 @@ function header(page) {
     <details class="langs"><summary title="Language">${GLOBE}${codes}<i class="caret"></i></summary><div class="langlist" role="listbox" aria-label="Language">${items}</div></details>
   </div>
   <div class="stripe"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-</header>`;
+</header>${promo()}`;
 }
 function footer() {
   return `<footer>
