@@ -10,7 +10,7 @@ does not collect, store on any server, or share any personal data.**
 
 ## What the app does not do
 
-- It **sends nothing of yours over the internet**: there is no server of ours for it to talk to. Its only connections go through the Google Play Store app on your phone, to check for updates and, if you buy an upgrade, to handle the purchase (see below).
+- It **sends nothing of yours over the internet**: there is no server of ours for it to talk to. Its only connections are Google's: through the Google Play Store app on your phone, to check for updates and, if you buy an upgrade, to handle the purchase (see below).
 - It has **no accounts, no advertising, no analytics and no tracking**.
 - It does not collect your name, email, location, contacts or any identifier.
 
@@ -44,7 +44,7 @@ app works as before.
 The free version needs no purchase. If you buy an upgrade, the payment is
 handled entirely by Google Play under Google's own privacy policy; the app
 only learns whether the upgrade is bought. The developer receives no payment
-details. The app does this with Google's Play Billing library, which is why Android lists the internet and Google Play billing permissions for it.
+details. The app does this with Google's Play Billing library, which is why Android lists the internet and Google Play billing permissions for it. That library may also send Google its own technical information about the purchase process, under Google's privacy policy.
 
 ## Updates
 
@@ -115,7 +115,7 @@ recopila datos personales, no los guarda en ningún servidor y no los comparte.*
 
 ## Lo que la app no hace
 
-- **No envía nada tuyo por internet**: no hay ningún servidor nuestro con el que hable. Sus únicas conexiones pasan por la app Google Play Store de tu teléfono, para buscar actualizaciones y, si compras una mejora, para gestionar la compra (ver abajo).
+- **No envía nada tuyo por internet**: no hay ningún servidor nuestro con el que hable. Sus únicas conexiones son las de Google: a través de la app Google Play Store de tu teléfono, para buscar actualizaciones y, si compras una mejora, para gestionar la compra (ver abajo).
 - **No tiene cuentas, publicidad, analíticas ni seguimiento.**
 - No recopila tu nombre, correo, ubicación, contactos ni ningún identificador.
 
@@ -150,7 +150,7 @@ resto de la app funciona igual.
 La versión gratuita no necesita ninguna compra. Si compras una mejora, el pago
 lo gestiona por completo Google Play, bajo su propia política de privacidad; la
 app solo sabe si la mejora está comprada. El desarrollador no recibe ningún
-dato de pago. La app lo hace con la biblioteca Play Billing de Google; por eso Android le muestra los permisos de internet y de facturación de Google Play.
+dato de pago. La app lo hace con la biblioteca Play Billing de Google; por eso Android le muestra los permisos de internet y de facturación de Google Play. Esa biblioteca también puede enviar a Google su propia información técnica sobre el proceso de compra, bajo la política de privacidad de Google.
 
 ## Actualizaciones
 
